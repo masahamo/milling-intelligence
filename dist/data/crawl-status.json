@@ -1,14 +1,14 @@
 {
-  "lastCrawlAt": "2026/12/22 11:32:42 JST",
+  "lastCrawlAt": "2026/12/23 10:01:35 JST",
   "lastCrawlSuccess": true,
   "todayNewDailyCount": 1,
   "todayNewCapexCount": 0,
   "dailyCandidatesCount": 6,
   "dailyAddedCount": 1,
-  "capexCandidatesCount": 42,
+  "capexCandidatesCount": 39,
   "capexAddedCount": 0,
-  "sourcesSucceededCount": 13,
-  "sourcesFailedCount": 1,
+  "sourcesSucceededCount": 10,
+  "sourcesFailedCount": 4,
   "warning": false,
   "warningMessage": null
 }
